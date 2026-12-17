@@ -1,6 +1,6 @@
 # Builds natively on the build machine and cross-compiles for each target
 # platform, so multi-arch images need no emulation.
-FROM --platform=$BUILDPLATFORM golang:1.26 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27 AS build
 ARG VERSION=dev
 ARG TARGETOS
 ARG TARGETARCH
